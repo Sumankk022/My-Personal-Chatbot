@@ -1,0 +1,168 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                      MAKEFILE QUICK REFERENCE                              ║
+║                   Search Assistant - Command Cheatsheet                     ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+📋 SHOW HELP
+═════════════════════════════════════════════════════════════════════════════
+
+  make                    👈 Show all available commands
+  make help              Show detailed help message
+  make quick-start       Show quick start guide
+
+
+🔧 INSTALLATION (First Time Only)
+═════════════════════════════════════════════════════════════════════════════
+
+  make install           Install everything (Python + Node)
+  make install-backend   Install Python dependencies only
+  make install-frontend  Install Node.js dependencies only
+  make setup             Complete setup (alias for install)
+
+
+🚀 RUN THE APPLICATION
+═════════════════════════════════════════════════════════════════════════════
+
+  Terminal 1:
+  $ make backend         Start backend server (port 8000)
+
+  Terminal 2:
+  $ make frontend        Start frontend dev server (port 5173)
+
+  Browser:
+  → Open http://localhost:5173
+
+
+⚡ SINGLE COMMAND (requires 2 terminals or background)
+═════════════════════════════════════════════════════════════════════════════
+
+  make run               Run backend AND frontend together
+
+
+📊 CHECK EVERYTHING
+═════════════════════════════════════════════════════════════════════════════
+
+  make health            Check if servers are running
+  make api-docs          Open API documentation (Swagger)
+  make api-test          Send test request to API
+
+
+🧹 CLEANUP
+═════════════════════════════════════════════════════════════════════════════
+
+  make clean             Clean Python/Node caches
+  make clean-all         Remove venv + node_modules (fresh start)
+  make stop              Stop running servers
+
+
+📝 DEVELOPMENT
+═════════════════════════════════════════════════════════════════════════════
+
+  make lint              Run ESLint on frontend
+  make format            Format code with Prettier
+  make test              Run tests
+
+
+═════════════════════════════════════════════════════════════════════════════
+
+COMMON WORKFLOWS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1️⃣  FIRST TIME SETUP:
+   $ make install         Install all dependencies
+   $ make backend         (Terminal 1) Start backend
+   $ make frontend        (Terminal 2) Start frontend
+   Open: http://localhost:5173
+
+2️⃣  DAILY DEVELOPMENT:
+   $ make backend         (Terminal 1) Start backend
+   $ make frontend        (Terminal 2) Start frontend
+   Edit code → Auto reload (Vite HMR)
+   $ make health          Anytime: Check servers
+
+3️⃣  FRESH START:
+   $ make clean-all       Remove everything
+   $ make install         Fresh install
+   $ make backend         Start backend
+   $ make frontend        Start frontend
+
+4️⃣  QUICK TEST:
+   $ make backend         (Terminal 1)
+   $ make health          (Terminal 2) Check status
+   $ make api-test        Test API endpoint
+
+═════════════════════════════════════════════════════════════════════════════
+
+QUICK REFERENCE BY USE CASE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Getting Started:
+  make quick-start
+  make install
+  make backend      # Terminal 1
+  make frontend     # Terminal 2
+
+Development:
+  make backend      # Terminal 1
+  make frontend     # Terminal 2
+  make health       # Check status
+  make api-test     # Test API
+
+Cleanup:
+  make clean        # Quick cleanup
+  make clean-all    # Complete reset
+
+Documentation:
+  make api-docs     # Open Swagger UI
+  make help         # Show all commands
+
+═════════════════════════════════════════════════════════════════════════════
+
+PORTS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Backend:          http://localhost:8000
+  Frontend:         http://localhost:5173
+  API Docs:         http://localhost:8000/docs
+  Health Check:     http://localhost:8000/health
+
+═════════════════════════════════════════════════════════════════════════════
+
+TROUBLESHOOTING:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Problem                  Solution
+──────────────────────  ─────────────────────────────────────
+Venv not found          → make install
+Node modules missing    → make install-frontend
+"make: command not found" → Install: brew install make
+Servers won't start     → make stop, then make backend
+Need fresh start        → make clean-all && make install
+
+═════════════════════════════════════════════════════════════════════════════
+
+ENVIRONMENT:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Backend Port:          8000 (change in Makefile)
+Frontend Port:         5173 (auto-increments if in use)
+Python Version:        3.13+
+Node Version:          16+
+
+═════════════════════════════════════════════════════════════════════════════
+
+NEED HELP?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+See These Files:
+  • MAKEFILE_GUIDE.md     Detailed Makefile documentation
+  • QUICK_START.md        2-minute setup guide
+  • SETUP.md              Complete installation guide
+  • COMMANDS.md           Manual command reference
+  • README.md             Project overview
+
+═════════════════════════════════════════════════════════════════════════════
+
+                         Happy Coding! 🚀
+
+═════════════════════════════════════════════════════════════════════════════
